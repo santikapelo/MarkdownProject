@@ -16,6 +16,7 @@ Description of the project [Git Documentation](https://git-scm.com/doc)
 
 ### Introduction
 
+New line
 ![Project Logo](images/logo.png)
 
 ### Features
