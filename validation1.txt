@@ -1,0 +1,81 @@
+commit c8fd8dd68e2431ea52d0b50c9d3719df23f57251
+Author: Santi <21754557F@iespoblenou.org>
+Date:   Wed Nov 26 08:19:45 2025 +0100
+
+    Merge add-license branch into main
+
+ LICENSE.md | 21 +++++++++++++++++++++
+ 1 file changed, 21 insertions(+)
+
+commit 9190f353e0c7b45c851f4b1bf27b81bf2a2e7048
+Author: Santi <21754557F@iespoblenou.org>
+Date:   Wed Nov 19 09:42:42 2025 +0100
+
+    Enhance README with formatting
+
+ README.md | 16 ++++++++++++++++
+ 1 file changed, 16 insertions(+)
+
+commit 17c637e59df446a5af8ec970b972602caca62652
+Author: Santi <21754557F@iespoblenou.org>
+Date:   Wed Nov 19 09:18:30 2025 +0100
+
+    Add feature list table to README
+
+ README.md | 6 ++++++
+ 1 file changed, 6 insertions(+)
+
+commit 0cc2e3a1941b8128490599a578d573d7dd5f61c1
+Author: Santi <21754557F@iespoblenou.org>
+Date:   Wed Nov 19 09:11:24 2025 +0100
+
+    Add project logo to README
+
+ README.md       |   2 ++
+ images/logo.png | Bin 0 -> 4382 bytes
+ 2 files changed, 2 insertions(+)
+
+commit 7be6e2431c5494921228bb4b9399e2a9715a993b
+Author: Santi <21754557F@iespoblenou.org>
+Date:   Wed Nov 19 08:56:15 2025 +0100
+
+    Add sections to README
+
+ README.md | 10 ++++++++++
+ 1 file changed, 10 insertions(+)
+
+commit 1775b8fcdc0f909724b5dbb5864d51176e7a645b
+Author: Santi <21754557F@iespoblenou.org>
+Date:   Wed Nov 19 08:53:36 2025 +0100
+
+    Add hyperlinks to README
+
+ README.md | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 35dc1f6c8bf3cad9c79250e8063cba42ac231a2a
+Author: Santi <21754557F@iespoblenou.org>
+Date:   Wed Nov 19 08:47:12 2025 +0100
+
+    Add Table of Contents to README
+
+ README.md | 12 ++++++++++++
+ 1 file changed, 12 insertions(+)
+
+commit 49e42ab7824200ae1544eb0f4fd5d27914ce501f
+Author: Santi <21754557F@iespoblenou.org>
+Date:   Wed Nov 19 08:38:05 2025 +0100
+
+    Add README with project introduction
+
+ README.md | 3 +++
+ 1 file changed, 3 insertions(+)
+
+commit 22645510360e2f6f5c7152515e7dfc942af7a227
+Author: Santi <21754557F@iespoblenou.org>
+Date:   Wed Nov 19 08:33:12 2025 +0100
+
+    Initial commit with .gitignore
+
+ .gitignore | 1 +
+ 1 file changed, 1 insertion(+)
